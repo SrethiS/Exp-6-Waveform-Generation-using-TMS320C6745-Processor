@@ -18,7 +18,11 @@ USB Cable
 
 # Procedure for build a project on wave generation using TMS320C6745 DSP
 
-
+1.Hardware Setup:Power and PC Connections.Connect the 5V DC adapter to the TMS320C6745 DSP kit. Connect the JTAG/USB port of the kit to the PC using the USB cable. Connect the DAC output header/audio jack of the kit to the Oscilloscope (CRO) probe.
+2.Create a CCS v4 Project:Open Code Composer Studio v4. Go to File > New > CCS C/C++ Project. Name the project (e.g., Waveform_Gen), select target device as TMS320C6745, and set project type to Executable.
+3.Add Source Code:Right-click on the project in project explorer, select New > Source File. Save it as main.c. Copy and paste one of the program codes given below.
+4.Build and Load:Go to Project > Build Project (Ctrl+B) to compile. Check for zero errors. Then go to Target > Connect Target and load the compiled .out executable file to the DSP target memory via Target > Load Program.
+5.Execute and Observe:Run the program (F5). Observe the output waveform on the CRO channel, or use CCS View > Graph > Time/Frequency to plot memory buffer values.
 
 # Program for Triangualar wave generation using TMS320C6745 DSP
 
